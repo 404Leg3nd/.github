@@ -66,6 +66,31 @@
 
 <p><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/pytorch.svg" alt="PyTorch" title="PyTorch" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/opencv.svg" alt="OpenCV" title="OpenCV" height="32"></p>
 
+## Team
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://www.linkedin.com/in/mohamed-hosni-17b787369/"><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/team-hosni.png" alt="Mohamed Hosni" width="140"></a>
+      <br><b>Mohamed Hosni</b>
+      <br>CEO
+      <br><a href="https://www.linkedin.com/in/mohamed-hosni-17b787369/">LinkedIn</a> · <a href="https://github.com/mohmmed50">GitHub</a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://www.linkedin.com/in/ebrahim-mehasen/"><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/team-ebrahim.png" alt="Ebrahim Mehasen" width="140"></a>
+      <br><b>Ebrahim Mehasen</b>
+      <br>CTO
+      <br><a href="https://www.linkedin.com/in/ebrahim-mehasen/">LinkedIn</a> · <a href="https://github.com/ebrahimmehasen">GitHub</a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://www.linkedin.com/in/mohamed-hossam-926390289/"><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/team-hossam.png" alt="Mohamed Hossam" width="140"></a>
+      <br><b>Mohamed Hossam</b>
+      <br>CFO
+      <br><a href="https://www.linkedin.com/in/mohamed-hossam-926390289/">LinkedIn</a> · <a href="https://github.com/mohamedhossam20">GitHub</a>
+    </td>
+  </tr>
+</table>
+
 ## Work with us
 
 Tell us what is slowing your business down: [404legend.space](https://404legend.space) or [WhatsApp](https://wa.me/201150386690).
