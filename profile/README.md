@@ -46,28 +46,25 @@
 
 ## Skills
 
-<table>
-  <tr>
-    <td><b>Web</b></td>
-    <td><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/react.svg" alt="React" title="React" height="32">&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/nextjs-light.svg"><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/nextjs.svg" alt="Next.js" title="Next.js" height="32"></picture>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/typescript.svg" alt="TypeScript" title="TypeScript" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/html5.svg" alt="HTML5" title="HTML5" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/css3.svg" alt="CSS3" title="CSS3" height="32"></td>
-  </tr>
-  <tr>
-    <td><b>Mobile and desktop</b></td>
-    <td><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/flutter.svg" alt="Flutter" title="Flutter" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/dart.svg" alt="Dart" title="Dart" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/android.svg" alt="Android" title="Android" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/qt.svg" alt="Qt" title="Qt" height="32"></td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/nodejs.svg" alt="Node.js" title="Node.js" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/python.svg" alt="Python" title="Python" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/dotnetcore.svg" alt=".NET" title=".NET" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/csharp.svg" alt="C#" title="C#" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/laravel.svg" alt="Laravel" title="Laravel" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/php.svg" alt="PHP" title="PHP" height="32"></td>
-  </tr>
-  <tr>
-    <td><b>Data and cloud</b></td>
-    <td><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/mysql.svg" alt="MySQL" title="MySQL" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/sqlite.svg" alt="SQLite" title="SQLite" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/supabase.svg" alt="Supabase" title="Supabase" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/cloudflare.svg" alt="Cloudflare" title="Cloudflare" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/docker.svg" alt="Docker" title="Docker" height="32"></td>
-  </tr>
-  <tr>
-    <td><b>AI</b></td>
-    <td><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/pytorch.svg" alt="PyTorch" title="PyTorch" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/opencv.svg" alt="OpenCV" title="OpenCV" height="32"></td>
-  </tr>
-</table>
+**Web**
+
+<p><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/react.svg" alt="React" title="React" height="32">&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/nextjs-light.svg"><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/nextjs.svg" alt="Next.js" title="Next.js" height="32"></picture>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/typescript.svg" alt="TypeScript" title="TypeScript" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/html5.svg" alt="HTML5" title="HTML5" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/css3.svg" alt="CSS3" title="CSS3" height="32"></p>
+
+**Mobile and desktop**
+
+<p><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/flutter.svg" alt="Flutter" title="Flutter" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/dart.svg" alt="Dart" title="Dart" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/android.svg" alt="Android" title="Android" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/qt.svg" alt="Qt" title="Qt" height="32"></p>
+
+**Backend**
+
+<p><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/nodejs.svg" alt="Node.js" title="Node.js" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/python.svg" alt="Python" title="Python" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/dotnetcore.svg" alt=".NET" title=".NET" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/csharp.svg" alt="C#" title="C#" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/laravel.svg" alt="Laravel" title="Laravel" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/php.svg" alt="PHP" title="PHP" height="32"></p>
+
+**Data and cloud**
+
+<p><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/mysql.svg" alt="MySQL" title="MySQL" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/sqlite.svg" alt="SQLite" title="SQLite" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/supabase.svg" alt="Supabase" title="Supabase" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/cloudflare.svg" alt="Cloudflare" title="Cloudflare" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/docker.svg" alt="Docker" title="Docker" height="32"></p>
+
+**AI**
+
+<p><img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/pytorch.svg" alt="PyTorch" title="PyTorch" height="32">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/404Leg3nd/.github/main/profile/assets/stack/opencv.svg" alt="OpenCV" title="OpenCV" height="32"></p>
 
 ## Work with us
 
